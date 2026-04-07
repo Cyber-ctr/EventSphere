@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EventSphere | Social Event Platform</title>
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+  <header>
+    <div class="header-inner">
+      <div>
+        <h1>EventSphere</h1>
+        <p>Connect • Plan • Celebrate</p>
+      </div>
+      <div class="header-actions">
+        <span id="welcome"></span>
+        <button id="logoutBtn" class="secondary" style="display: none;">Logout</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="status" class="status"></section>
+
+    <section id="auth" class="panel">
+      <h2>Welcome to EventSphere</h2>
+      <p id="auth-welcome"></p>
+      <div class="auth-row">
+        <form id="loginForm" class="auth-card">
+          <h3>Login</h3>
+          <label>Email</label>
+          <input type="email" name="email" required>
+          <label>Password</label>
+          <input type="password" name="password" required>
+          <button type="submit">Login</button>
+        </form>
+
+        <form id="registerForm" class="auth-card">
+          <h3>Register</h3>
+          <label>Username</label>
+          <input type="text" name="username" required>
+          <label>Email</label>
+          <input type="email" name="email" required>
+          <label>Password</label>
+          <input type="password" name="password" required>
+          <button type="submit">Register</button>
+        </form>
+      </div>
+      <p class="footnote">Tip: Use <strong>admin@example.com</strong> / <strong>password</strong> to try the demo.</p>
+    </section>
+
+    <section id="dashboard" class="panel" style="display: none;">
+      <div class="grid">
+        <div class="grid-item">
+          <h2>Create Event</h2>
+          <form id="createEventForm" class="card">
+            <label>Title</label>
+            <input name="title" type="text" required>
+            <label>Description</label>
+            <textarea name="description" rows="3"></textarea>
+            <label>Date</label>
+            <input name="date" type="date" required>
+            <button type="submit">Create</button>
+          </form>
+        </div>
+
+        <div class="grid-item">
+          <h2>Your Invites</h2>
+          <div id="invitesContainer" class="card"></div>
+        </div>
+
+        <div class="grid-item">
+          <h2>Messages</h2>
+          <div id="messagesContainer" class="card"></div>
+          <form id="messageForm" class="card">
+            <label>Send message</label>
+            <select id="messageTo" name="toUserId"></select>
+            <textarea name="content" rows="2" placeholder="Write a message..."></textarea>
+            <button type="submit">Send</button>
+          </form>
+        </div>
+      </div>
+
+      <section class="panel">
+        <h2>Event Feed</h2>
+        <div id="eventsContainer"></div>
+      </section>
+    </section>
+  </main>
+
+  <div id="inviteModal" class="modal" style="display: none;">
+    <div class="modal-content">
+      <h3>Invite people to <span id="inviteEventTitle"></span></h3>
+      <form id="inviteForm">
+        <input id="inviteEventId" type="hidden">
+        <label>Emails (comma separated)</label>
+        <input id="inviteEmails" type="text" placeholder="friend@example.com">
+        <div class="modal-actions">
+          <button type="button" id="inviteCancel" class="secondary">Cancel</button>
+          <button type="submit">Send Invites</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="./js/script.js"></script>
+</body>
+
+</html>

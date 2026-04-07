@@ -1,0 +1,35 @@
+{
+  "name": "eventsphere",
+  "version": "1.0.0",
+  "description": "A lightweight Event Social Network (mini Facebook for events) built with Node.js, Express, and SQLite.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "lint": "eslint .",
+    "test": "echo \"No test specified\" && exit 0"
+  },
+  "keywords": [
+    "events",
+    "social-network",
+    "express",
+    "sqlite",
+    "nodejs"
+  ],
+  "author": "Your Name",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "body-parser": "^1.20.2",
+    "express": "^4.18.2",
+    "express-session": "^1.17.3",
+    "sqlite3": "^6.0.1"
+  },
+  "devDependencies": {
+    "eslint": "^8.57.0",
+    "nodemon": "^3.1.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
