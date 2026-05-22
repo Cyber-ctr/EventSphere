@@ -2,10 +2,10 @@
   "name": "eventsphere",
   "version": "1.0.0",
   "description": "A lightweight Event Social Network (mini Facebook for events) built with Node.js, Express, and SQLite.",
-  "main": "index.js",
+  "main": "src/server.js",
   "scripts": {
-    "start": "node index.js",
-    "dev": "nodemon index.js",
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
     "lint": "eslint .",
     "test": "echo \"No test specified\" && exit 0"
   },
@@ -13,17 +13,24 @@
     "events",
     "social-network",
     "express",
-    "sqlite",
+    "postgres",
     "nodejs"
   ],
   "author": "Your Name",
   "license": "ISC",
   "type": "commonjs",
   "dependencies": {
-    "body-parser": "^1.20.2",
-    "express": "^4.18.2",
-    "express-session": "^1.17.3",
-    "sqlite3": "^6.0.1"
+    "bcrypt": "^6.0.0",
+    "body-parser": "^1.20.5",
+    "connect-pg-simple": "^9.0.1",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^4.22.2",
+    "express-rate-limit": "^8.5.2",
+    "express-session": "^1.19.0",
+    "express-validator": "^7.3.2",
+    "helmet": "^8.2.0",
+    "pg": "^8.11.5"
   },
   "devDependencies": {
     "eslint": "^8.57.0",
@@ -31,5 +38,13 @@
   },
   "engines": {
     "node": ">=18.0.0"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Cyber-ctr/EventSphere.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Cyber-ctr/EventSphere/issues"
+  },
+  "homepage": "https://github.com/Cyber-ctr/EventSphere#readme"
 }
